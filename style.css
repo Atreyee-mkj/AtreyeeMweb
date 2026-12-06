@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    padding: 50px;
+    font-family: Arial, sans-serif;
+    background: maroon;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 80px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: teal;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.intro img {
+    width: 280px;
+    border-radius: 10px;
+}
+
+.intro-text {
+    max-width: 500px;
+}
+
+.intro-text h2 {
+    margin-top: 0;
+}
+
+.skills-page {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.skills-page h1 {
+    text-align: center;
+    font-size: 3rem;
+}
+
+.intro {
+    text-align: center;
+    max-width: 650px;
+    margin: 20px auto 60px;
+    color: white;
+    line-height: 1.7;
+}
+
+.interest {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 70px;
+}
+
+.interest img {
+    width: 280px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.interest h2 {
+    margin-top: 0;
+}
+
+.interest p {
+    line-height: 1.7;
+    color: white;
+}
+
+@media (max-width: 700px) {
+    .interest {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .interest img {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+#fun-facts {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 80px auto;
+    width: 85%;
+    flex-wrap: wrap;
+}
+
+.fact-card {
+    width: 320px;
+    padding: 25px;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+}
+
+#coding {
+    background: teal;
+}
+
+#creative {
+    background: teal;
+}
+
+.fact-card h2 {
+    margin-top: 0;
+}
+
+.fact-card p {
+    line-height: 1.6;
+}
